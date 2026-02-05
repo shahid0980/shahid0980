@@ -1,5 +1,27 @@
-# 💫 About Me:
-i am a fulllstack develper.<br>
+# 👨‍💻 About Me
+
+Hi, I’m a passionate **Full Stack Developer** with a strong foundation in building scalable, efficient, and user-friendly web applications. I work across both frontend and backend, turning ideas into reliable digital products.
+
+My core skill set includes:
+
+- React.js  
+- Node.js  
+- MongoDB  
+- PostgreSQL  
+- Docker  
+- AWS  
+- Python  
+
+I enjoy designing clean user interfaces, developing secure backend APIs, and deploying applications using modern cloud and container technologies.
+
+I hold a **Bachelor’s degree in Science**, which has strengthened my analytical thinking and problem-solving approach. I’m always eager to learn new technologies, improve my craft, and build solutions that make a real impact.
+
+
+
+## 💡 Short Summary
+
+I’m a **Full Stack Developer** experienced in React.js, Node.js, MongoDB, PostgreSQL, Docker, AWS, and Python. I specialize in building modern, scalable web applications from frontend to backend. With a science degree and a strong problem-solving mindset, I focus on writing clean code and delivering high-quality solutions.
+
 
 
 
